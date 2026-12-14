@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Ismail Hadhi (`@bald-os`) 👋
 
-<!--
-**bald-os/bald-os** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Bachelor of Computer Applications (BCA)** student from Kerala, India, building foundational skills in **Computer Networking, Linux Administration, and Cybersecurity**.
 
-Here are some ideas to get you started:
+- 🔭 **Currently working on:** Hands-on SOC Analyst labs (Windows & Linux log analysis, packet inspection, and alert triage)
+- 🌱 **Currently learning:** TCP/IP networking, Cisco Packet Tracer, Wireshark, OSINT, and Web Application Security
+- 🛠️ **Tools & Environments:** Parrot OS, Kali Linux, Ubuntu, Windows Event Viewer, Wireshark, Burp Suite, Cisco Packet Tracer
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/hadiee)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📂 Featured Lab Work
+- **[SOC-Analyst-Internship-Labs](https://github.com/bald-os/SOC-Analyst-Internship-Labs)** *(In Progress)* — Documented labs covering Linux `/var/log/auth.log`, Windows Security Event Logs, and SOC triage workflows.
