@@ -10,4 +10,4 @@ I'm a **Bachelor of Computer Applications (BCA)** student from Kerala, India, bu
 ---
 
 ### 📂 Featured Lab Work
-- **[SOC-Analyst-Internship-Labs](https://github.com/bald-os/SOC-Analyst-Internship-Labs)** *(In Progress)* — Documented labs covering Linux `/var/log/auth.log`, Windows Security Event Logs, and SOC triage workflows.
+- **[SOC-Analyst-Internship-Labs](https://github.com/bald-os/SOC-Analyst-Internship-Labs)** *(Completed ✅)* — Documented labs covering Linux `/var/log/auth.log`, Windows Security Event Logs, and SOC triage workflows.
